@@ -1,16 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
-import 'package:page_transition/page_transition.dart';
 import 'package:provider/provider.dart';
 
-import '/main.dart';
-import '/flutter_flow/flutter_flow_theme.dart';
-import '/flutter_flow/lat_lng.dart';
-import '/flutter_flow/place.dart';
 import '/flutter_flow/flutter_flow_util.dart';
-import 'serialization_util.dart';
 
 import '/index.dart';
 
@@ -51,21 +44,6 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           name: HomePageWidget.routeName,
           path: HomePageWidget.routePath,
           builder: (context, params) => HomePageWidget(),
-        ),
-        FFRoute(
-          name: EquipePageWidget.routeName,
-          path: EquipePageWidget.routePath,
-          builder: (context, params) => EquipePageWidget(),
-        ),
-        FFRoute(
-          name: ObjetivosPageWidget.routeName,
-          path: ObjetivosPageWidget.routePath,
-          builder: (context, params) => ObjetivosPageWidget(),
-        ),
-        FFRoute(
-          name: DiagramasPageWidget.routeName,
-          path: DiagramasPageWidget.routePath,
-          builder: (context, params) => DiagramasPageWidget(),
         )
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );

@@ -56,10 +56,6 @@ abstract class FlutterFlowTheme {
   late Color error;
   late Color info;
 
-  late Color verdeClaro;
-  late Color verdeEscuro;
-  late Color cinzaClaro;
-
   FFDesignTokens get designToken => FFDesignTokens(this);
 
   @Deprecated('Use displaySmallFamily instead')
@@ -148,13 +144,13 @@ class LightModeTheme extends FlutterFlowTheme {
   @Deprecated('Use tertiary instead')
   Color get tertiaryColor => tertiary;
 
-  late Color primary = const Color(0xFF1B8F3A);
+  late Color primary = const Color(0xFF4B39EF);
   late Color secondary = const Color(0xFF39D2C0);
   late Color tertiary = const Color(0xFFEE8B60);
   late Color alternate = const Color(0xFFE0E3E7);
-  late Color primaryText = const Color(0xFF1F2933);
+  late Color primaryText = const Color(0xFF14181B);
   late Color secondaryText = const Color(0xFF57636C);
-  late Color primaryBackground = const Color(0xFFF5F7F6);
+  late Color primaryBackground = const Color(0xFFF1F4F8);
   late Color secondaryBackground = const Color(0xFFFFFFFF);
   late Color accent1 = const Color(0x4C4B39EF);
   late Color accent2 = const Color(0x4D39D2C0);
@@ -164,10 +160,6 @@ class LightModeTheme extends FlutterFlowTheme {
   late Color warning = const Color(0xFFF9CF58);
   late Color error = const Color(0xFFFF5963);
   late Color info = const Color(0xFFFFFFFF);
-
-  late Color verdeClaro = const Color(0xFF1B8F3A);
-  late Color verdeEscuro = const Color(0xFF0F5132);
-  late Color cinzaClaro = const Color(0xFFF5F7F6);
 }
 
 abstract class Typography {
@@ -354,10 +346,6 @@ class DarkModeTheme extends FlutterFlowTheme {
   late Color warning = const Color(0xFFF9CF58);
   late Color error = const Color(0xFFFF5963);
   late Color info = const Color(0xFFFFFFFF);
-
-  late Color verdeClaro = const Color(0xFFB2EBEC);
-  late Color verdeEscuro = const Color(0xFF2AD99F);
-  late Color cinzaClaro = const Color(0xFF738BE3);
 }
 
 class FFDesignTokens {
